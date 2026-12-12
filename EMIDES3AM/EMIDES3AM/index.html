@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>EMIDES3AM — Nossa História | SENAI Aracaju 2024–2026</title>
+<meta name="description" content="Arquivo de memórias da turma EMIDES3AM, Desenvolvimento de Sistemas, SENAI Aracaju, 2024–2026.">
+<meta name="theme-color" content="#050b1f">
+<link rel="icon" href="assets/icons/icone.svg">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Unbounded:wght@300;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="ceu" aria-hidden="true"></canvas>
+<div id="intro">
+  <div class="orbita" aria-hidden="true"></div>
+  <p class="intro-nome">EMIDES3AM</p>
+  <p>Três anos guardados em um só lugar.</p>
+  <button id="pular" class="botao">Pular introdução</button>
+</div>
+<header><nav aria-label="Linha do tempo"><span id="trilho"></span><ul id="menu"></ul></nav></header>
+<main id="app" tabindex="-1"></main>
+<button id="topo" class="botao" aria-label="Voltar ao topo" hidden>↑</button>
+<dialog id="lb" aria-label="Visualizador de fotos">
+  <button class="botao fechar" aria-label="Fechar">✕</button>
+  <button class="botao ant" aria-label="Anterior">‹</button>
+  <figure></figure>
+  <button class="botao prox" aria-label="Próxima">›</button>
+  <p aria-live="polite"></p>
+</dialog>
+<noscript>Ative o JavaScript para ver o álbum.</noscript>
+<script src="js/data.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

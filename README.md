@@ -1,4 +1,4 @@
-# EMIDES3AM — Nossa História
+# EMIDES3AM -— Nossa História
 
 **Rodar:** abra `index.html` no navegador (ou `python -m http.server` nesta pasta).
 

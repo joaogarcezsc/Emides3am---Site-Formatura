@@ -2,6 +2,7 @@
 const DADOS = {
   curso: "Ensino Médio Integrado ao Técnico em Desenvolvimento de Sistemas",
   integrantes: [
+    "JOÃO MANOEL CHAGAS GARCEZ",
     "DANIEL BRAGA GOMES",
     "MOYSES DA SILVA RIBEIRO",
     "FRANK ELIEL DA SILVA SANTOS",
